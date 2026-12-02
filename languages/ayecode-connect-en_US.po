@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: AyeCode Connect 1.4.23\n"
+"Project-Id-Version: AyeCode Connect 2.0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-30 12:38+0530\n"
-"PO-Revision-Date: 2026-09-30 12:38+0530\n"
+"POT-Creation-Date: 2026-12-02 18:44+0530\n"
+"PO-Revision-Date: 2026-12-02 18:44+0530\n"
 "Last-Translator: \n"
 "Language-Team: AyeCode Ltd <contact@ayecode.io>\n"
 "Language: en_US\n"
@@ -26,49 +26,49 @@ msgstr ""
 "X-Poedit-SearchPathExcluded-4: vendor/ayecode/wp-font-awesome-settings/"
 "assets\n"
 
-#: ayecode-connect.php:98 includes/class-ayecode-demo-content.php:290
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3248
+#: ayecode-connect.php:108 includes/class-ayecode-demo-content.php:290
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3286
 msgid "Settings"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:35
+#: blocks/class-ayecode-wp-nav.php:39
 msgid "AyeNav"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:39
+#: blocks/class-ayecode-wp-nav.php:43
 msgid ""
 "A Block to add GeoDirectory and UsersWP dynamic menu items to the WP "
 "Navigation Block."
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:43 blocks/class-ayecode-wp-nav.php:172
-#: blocks/class-ayecode-wp-nav.php:182 blocks/class-ayecode-wp-nav.php:192
-#: blocks/class-ayecode-wp-nav.php:203 blocks/class-ayecode-wp-nav.php:211
-#: blocks/class-ayecode-wp-nav.php:222 blocks/class-ayecode-wp-nav.php:232
-#: blocks/class-ayecode-wp-nav.php:242
+#: blocks/class-ayecode-wp-nav.php:47 blocks/class-ayecode-wp-nav.php:176
+#: blocks/class-ayecode-wp-nav.php:186 blocks/class-ayecode-wp-nav.php:196
+#: blocks/class-ayecode-wp-nav.php:207 blocks/class-ayecode-wp-nav.php:215
+#: blocks/class-ayecode-wp-nav.php:226 blocks/class-ayecode-wp-nav.php:236
+#: blocks/class-ayecode-wp-nav.php:246
 #: vendor/ayecode/wp-super-duper/sd-functions.php:2117
 #: vendor/ayecode/wp-super-duper/sd-functions.php:2138
 #: vendor/ayecode/wp-super-duper/sd-functions.php:2243
 msgid "Link"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:45
+#: blocks/class-ayecode-wp-nav.php:49
 msgid "Content"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:54 blocks/class-ayecode-wp-nav.php:266
-#: blocks/class-ayecode-wp-nav.php:281 blocks/class-ayecode-wp-nav.php:295
-#: blocks/class-ayecode-wp-nav.php:305 blocks/class-ayecode-wp-nav.php:315
-#: blocks/class-ayecode-wp-nav.php:325 blocks/class-ayecode-wp-nav.php:335
-#: blocks/class-ayecode-wp-nav.php:347 blocks/class-ayecode-wp-nav.php:357
-#: blocks/class-ayecode-wp-nav.php:367 blocks/class-ayecode-wp-nav.php:377
-#: blocks/class-ayecode-wp-nav.php:389 blocks/class-ayecode-wp-nav.php:399
-#: blocks/class-ayecode-wp-nav.php:409 blocks/class-ayecode-wp-nav.php:419
-#: blocks/class-ayecode-wp-nav.php:435
+#: blocks/class-ayecode-wp-nav.php:58 blocks/class-ayecode-wp-nav.php:270
+#: blocks/class-ayecode-wp-nav.php:285 blocks/class-ayecode-wp-nav.php:299
+#: blocks/class-ayecode-wp-nav.php:309 blocks/class-ayecode-wp-nav.php:319
+#: blocks/class-ayecode-wp-nav.php:329 blocks/class-ayecode-wp-nav.php:339
+#: blocks/class-ayecode-wp-nav.php:351 blocks/class-ayecode-wp-nav.php:361
+#: blocks/class-ayecode-wp-nav.php:371 blocks/class-ayecode-wp-nav.php:381
+#: blocks/class-ayecode-wp-nav.php:393 blocks/class-ayecode-wp-nav.php:403
+#: blocks/class-ayecode-wp-nav.php:413 blocks/class-ayecode-wp-nav.php:423
+#: blocks/class-ayecode-wp-nav.php:439
 msgid "Link styles"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:55
+#: blocks/class-ayecode-wp-nav.php:59
 #: vendor/ayecode/wp-super-duper/sd-functions.php:765
 #: vendor/ayecode/wp-super-duper/sd-functions.php:804
 #: vendor/ayecode/wp-super-duper/sd-functions.php:940
@@ -82,11 +82,11 @@ msgstr ""
 msgid "Typography"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:58
+#: blocks/class-ayecode-wp-nav.php:62
 msgid "Styles"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:67
+#: blocks/class-ayecode-wp-nav.php:71
 #: vendor/ayecode/wp-super-duper/sd-functions.php:93
 #: vendor/ayecode/wp-super-duper/sd-functions.php:164
 #: vendor/ayecode/wp-super-duper/sd-functions.php:221
@@ -112,149 +112,149 @@ msgstr ""
 msgid "Wrapper Styles"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:68 blocks/class-ayecode-wp-nav.php:71
+#: blocks/class-ayecode-wp-nav.php:72 blocks/class-ayecode-wp-nav.php:75
 #: vendor/ayecode/wp-super-duper/sd-functions.php:1591
 #: vendor/ayecode/wp-super-duper/sd-functions.php:1615
 #: vendor/ayecode/wp-super-duper/sd-functions.php:1639
 msgid "Advanced"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:89 blocks/class-ayecode-wp-nav.php:219
-#: blocks/class-ayecode-wp-nav.php:560
+#: blocks/class-ayecode-wp-nav.php:93 blocks/class-ayecode-wp-nav.php:223
+#: blocks/class-ayecode-wp-nav.php:564
 msgid "Home"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:90 blocks/class-ayecode-wp-nav.php:177
+#: blocks/class-ayecode-wp-nav.php:94 blocks/class-ayecode-wp-nav.php:181
 msgid "Page"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:91 blocks/class-ayecode-wp-nav.php:188
+#: blocks/class-ayecode-wp-nav.php:95 blocks/class-ayecode-wp-nav.php:192
 msgid "Post ID"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:92
+#: blocks/class-ayecode-wp-nav.php:96
 msgid "WP Login (logged out)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:93
+#: blocks/class-ayecode-wp-nav.php:97
 msgid "WP Logout (logged in)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:94 blocks/class-ayecode-wp-nav.php:198
+#: blocks/class-ayecode-wp-nav.php:98 blocks/class-ayecode-wp-nav.php:202
 msgid "Custom URL"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:95 blocks/class-ayecode-wp-nav.php:583
+#: blocks/class-ayecode-wp-nav.php:99 blocks/class-ayecode-wp-nav.php:587
 msgid "Open Lightbox"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:100
+#: blocks/class-ayecode-wp-nav.php:104
 msgid "GD Search"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:101
+#: blocks/class-ayecode-wp-nav.php:105
 msgid "GD Location"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:104
+#: blocks/class-ayecode-wp-nav.php:108
 #, php-format
 msgid "%s (archive)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:106
+#: blocks/class-ayecode-wp-nav.php:110
 #, php-format
 msgid "%s (add listing)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:111
+#: blocks/class-ayecode-wp-nav.php:115
 msgid "GD Location Switcher"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:116
+#: blocks/class-ayecode-wp-nav.php:120
 msgid "UWP Login (logged out)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:117
+#: blocks/class-ayecode-wp-nav.php:121
 msgid "UWP Register (logged out)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:118
+#: blocks/class-ayecode-wp-nav.php:122
 msgid "UWP Forgot Password? (logged out)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:121
+#: blocks/class-ayecode-wp-nav.php:125
 msgid "Account (logged in)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:122
+#: blocks/class-ayecode-wp-nav.php:126
 msgid "Change Password (logged in)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:123
+#: blocks/class-ayecode-wp-nav.php:127
 msgid "Profile (logged in)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:124
+#: blocks/class-ayecode-wp-nav.php:128
 msgid "Log out (logged in)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:140 blocks/class-ayecode-wp-nav.php:179
+#: blocks/class-ayecode-wp-nav.php:144 blocks/class-ayecode-wp-nav.php:183
 msgid "Select Page"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:168
+#: blocks/class-ayecode-wp-nav.php:172
 msgid "Link Type"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:199
+#: blocks/class-ayecode-wp-nav.php:203
 msgid "Add custom link URL"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:200
+#: blocks/class-ayecode-wp-nav.php:204
 msgid "https://example.com"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:209
+#: blocks/class-ayecode-wp-nav.php:213
 msgid "Enter the BS > Contact form ID prefixed by a `#` eg: #contact-form"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:217
+#: blocks/class-ayecode-wp-nav.php:221
 msgid "Link Text"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:218
+#: blocks/class-ayecode-wp-nav.php:222
 msgid "Add custom link text or leave blank for dynamic"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:227
+#: blocks/class-ayecode-wp-nav.php:231
 msgid "Icon class"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:228
+#: blocks/class-ayecode-wp-nav.php:232
 msgid "Enter a font awesome icon class."
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:229
+#: blocks/class-ayecode-wp-nav.php:233
 msgid "fas fa-ship"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:237
+#: blocks/class-ayecode-wp-nav.php:241
 msgid "Aria label"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:238
+#: blocks/class-ayecode-wp-nav.php:242
 msgid "Describe the link for assistive technologies."
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:239
+#: blocks/class-ayecode-wp-nav.php:243
 msgid "Visit our facebook page"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:255
+#: blocks/class-ayecode-wp-nav.php:259
 msgid "Link style"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:257 blocks/class-ayecode-wp-nav.php:429
+#: blocks/class-ayecode-wp-nav.php:261 blocks/class-ayecode-wp-nav.php:433
 #: vendor/ayecode/wp-super-duper/sd-functions.php:55
 #: vendor/ayecode/wp-super-duper/sd-functions.php:142
 #: vendor/ayecode/wp-super-duper/sd-functions.php:296
@@ -267,32 +267,32 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:258
+#: blocks/class-ayecode-wp-nav.php:262
 msgid "Button"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:259
+#: blocks/class-ayecode-wp-nav.php:263
 msgid "Button rounded"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:260
+#: blocks/class-ayecode-wp-nav.php:264
 msgid "Button Icon Circle"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:261
+#: blocks/class-ayecode-wp-nav.php:265
 msgid "Iconbox bordered"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:262
+#: blocks/class-ayecode-wp-nav.php:266
 msgid "Iconbox filled"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:271
+#: blocks/class-ayecode-wp-nav.php:275
 #: includes/class-ayecode-connect-turnstile-settings.php:323
 msgid "Size"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:273
+#: blocks/class-ayecode-wp-nav.php:277
 #: vendor/ayecode/wp-super-duper/sd-functions.php:228
 #: vendor/ayecode/wp-super-duper/sd-functions.php:241
 #: vendor/ayecode/wp-super-duper/sd-functions.php:252
@@ -320,347 +320,486 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:274
+#: blocks/class-ayecode-wp-nav.php:278
 msgid "Extra Small (BS5)"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:275
+#: blocks/class-ayecode-wp-nav.php:279
 #: vendor/ayecode/wp-super-duper/sd-functions.php:253
 #: vendor/ayecode/wp-super-duper/sd-functions.php:316
 msgid "Small"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:276
+#: blocks/class-ayecode-wp-nav.php:280
 msgid "Medium"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:277
+#: blocks/class-ayecode-wp-nav.php:281
 #: vendor/ayecode/wp-super-duper/sd-functions.php:254
 #: vendor/ayecode/wp-super-duper/sd-functions.php:318
 msgid "Large"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:286
+#: blocks/class-ayecode-wp-nav.php:290
 #: vendor/ayecode/wp-super-duper/sd-functions.php:611
 msgid "Color"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:287
+#: blocks/class-ayecode-wp-nav.php:291
 msgid "Select the color."
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:290
+#: blocks/class-ayecode-wp-nav.php:294
 msgid "Custom colors"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:427
+#: blocks/class-ayecode-wp-nav.php:431
 msgid "Link Divider"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:430
+#: blocks/class-ayecode-wp-nav.php:434
 #: vendor/ayecode/wp-super-duper/sd-functions.php:284
 #: vendor/ayecode/wp-super-duper/sd-functions.php:929
 msgid "Left"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:431
+#: blocks/class-ayecode-wp-nav.php:435
 #: vendor/ayecode/wp-super-duper/sd-functions.php:285
 #: vendor/ayecode/wp-super-duper/sd-functions.php:930
 msgid "Right"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:575
+#: blocks/class-ayecode-wp-nav.php:579
 msgid "Sign in"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:580
+#: blocks/class-ayecode-wp-nav.php:584
 msgid "Sign out"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:587
+#: blocks/class-ayecode-wp-nav.php:591
 msgid "Custom"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:590
+#: blocks/class-ayecode-wp-nav.php:594
 msgid "Search"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:593
+#: blocks/class-ayecode-wp-nav.php:597
 msgid "Location"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:596
+#: blocks/class-ayecode-wp-nav.php:600
 msgid "Set Locationx"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:614
+#: blocks/class-ayecode-wp-nav.php:618
 msgid "Clear Location"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:638
+#: blocks/class-ayecode-wp-nav.php:642
 #, php-format
 msgid "Add %s"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:644
+#: blocks/class-ayecode-wp-nav.php:648
 msgid "Login"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:648
+#: blocks/class-ayecode-wp-nav.php:652
 msgid "Register"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:652
+#: blocks/class-ayecode-wp-nav.php:656
 msgid "Forgot Password"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:656
+#: blocks/class-ayecode-wp-nav.php:660
 msgid "Account"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:659
+#: blocks/class-ayecode-wp-nav.php:663
 msgid "Change password"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:662
+#: blocks/class-ayecode-wp-nav.php:666
 msgid "Profile"
 msgstr ""
 
-#: blocks/class-ayecode-wp-nav.php:665
+#: blocks/class-ayecode-wp-nav.php:669
 msgid "Log out"
 msgstr ""
 
-#: includes/class-ayecode-connect-remote-actions.php:1665
+#: includes/class-ayecode-connect-api.php:99
+msgid "This site has no API token yet."
+msgstr ""
+
+#: includes/class-ayecode-connect-remote-actions.php:1650
+#: includes/class-ayecode-connect-remote-actions.php:1847
 msgid "Download source not valid."
 msgstr ""
 
-#: includes/class-ayecode-connect-remote-actions.php:1879
+#: includes/class-ayecode-connect-remote-actions.php:1870
 msgid "Unable to connect to the filesystem. Please confirm your credentials."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:158
+#: includes/class-ayecode-connect-settings.php:159
 msgid ""
 "Could not access filesystem. Please ensure your credentials are correct."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:164
+#: includes/class-ayecode-connect-settings.php:165
 msgid "Filesystem initialization failed. Please try again."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:174
+#: includes/class-ayecode-connect-settings.php:175
 msgid "Source file does not exist."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:181
+#: includes/class-ayecode-connect-settings.php:182
 msgid "Could not create mu-plugins directory."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:188
+#: includes/class-ayecode-connect-settings.php:189
 msgid ""
 "Plugin installed successfully. This should resolve any update issues. If you "
 "still have issues, please contact support."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:190
+#: includes/class-ayecode-connect-settings.php:191
 msgid "Something went wrong during the installation. Please contact support."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:334
+#: includes/class-ayecode-connect-settings.php:332
 msgid "Plugin and theme update notifications must be enabled first"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:423
-#: includes/class-ayecode-connect-settings.php:657
+#: includes/class-ayecode-connect-settings.php:411
+msgid "Not available for local sites: our support team cannot reach this site."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:426
+#: includes/class-ayecode-connect-settings.php:780
 #, php-format
 msgid "Auto expires in %s"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:471
+#: includes/class-ayecode-connect-settings.php:474
 #: includes/class-ayecode-demo-content.php:181
 msgid "Something went wrong, try refreshing the page and trying again."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:472
+#: includes/class-ayecode-connect-settings.php:475
 #: includes/class-ayecode-demo-content.php:182
 msgid "Are you sure you with to disconnect your site?"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:535
+#: includes/class-ayecode-connect-settings.php:538
 msgid "Licenses cleared, refresh page to confirm."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:577
+#: includes/class-ayecode-connect-settings.php:592
+#, php-format
+msgid ""
+"This site cannot reach the AyeCode API (%s). Your host or a firewall may be "
+"blocking outgoing connections to api.ayecode.io."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:593
+msgid ""
+"This site cannot reach the AyeCode API. Your host or a firewall may be "
+"blocking outgoing connections to api.ayecode.io."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:594
+msgid "Connection troubleshooting"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:599
+msgid "Waiting for approval..."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:600
+msgid ""
+"Approve this site in your AyeCode account, on the page that opened when you "
+"clicked Connect Site. This page then shows the site as connected."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:601
+msgid "Check again"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:619
+msgid ""
+"This is a local site, so our server cannot reach it to install WP Easy "
+"Updates for you."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:620
+msgid ""
+"A Cloudflare security challenge stopped our server from reaching this site "
+"to install WP Easy Updates."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:621
+msgid ""
+"A firewall or security plugin on this site refused our server, so WP Easy "
+"Updates could not be installed."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:622
+msgid ""
+"Our server could not find this site's REST API (a security plugin may be "
+"turning it off), so WP Easy Updates could not be installed."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:623
+msgid "Our server could not reach this site to install WP Easy Updates."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:625
+#, php-format
+msgid "WP Easy Updates could not be installed: %s"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:627
+#, php-format
+msgid "This site could not ask the AyeCode API to install WP Easy Updates: %s"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:632
+#, php-format
+msgid "WP Easy Updates could not be installed for you (%s)."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:633
+msgid "WP Easy Updates could not be installed for you."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:639
+msgid "WP Easy Updates is needed for updates and one click add-on installs"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:641
+msgid "Install it by hand:"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:643
+msgid "Download WP Easy Updates"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:644
+#, php-format
+msgid "Go to %s and upload the zip file."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:644
+msgid "Plugins > Add New > Upload Plugin"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:645
+msgid "Activate it, then come back to this page."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:647
+msgid "Help with this"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:649
+msgid "Try again"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:688
 msgid ""
 "One click addon installs, live documentation search, support right from your "
 "WordPress Dashboard"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:585
+#: includes/class-ayecode-connect-settings.php:696
 #, php-format
 msgid "You are connected to AyeCode Connect as user: %s"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:592
+#: includes/class-ayecode-connect-settings.php:705
 msgid "Plugin and theme update notifications"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:595
-#: includes/class-ayecode-connect-settings.php:613
-#: includes/class-ayecode-connect-settings.php:631
-#: includes/class-ayecode-connect-settings.php:661
-#: includes/class-ayecode-connect-settings.php:679
-#: includes/class-ayecode-connect-settings.php:697
+#: includes/class-ayecode-connect-settings.php:708
+#: includes/class-ayecode-connect-settings.php:730
+#: includes/class-ayecode-connect-settings.php:751
+#: includes/class-ayecode-connect-settings.php:784
+#: includes/class-ayecode-connect-settings.php:806
+#: includes/class-ayecode-connect-settings.php:824
 msgid "Loading..."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:610
+#: includes/class-ayecode-connect-settings.php:723
 msgid "One click addon installs, no more license keys"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:628
+#: includes/class-ayecode-connect-settings.php:725
+msgid ""
+"Turn on update notifications first; licences are managed by the updates "
+"plugin."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:738
+msgid "Enable plugin and theme update notifications first"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:748
 msgid "Documentation and Support Widget"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:652
+#: includes/class-ayecode-connect-settings.php:775
 msgid "Temporary Support User Access"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:684
+#: includes/class-ayecode-connect-settings.php:787
+msgid "Our support team cannot reach a local site."
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:787
+msgid "Not available on local sites"
+msgstr ""
+
+#: includes/class-ayecode-connect-settings.php:811
 msgid "Disconnect site"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:694
+#: includes/class-ayecode-connect-settings.php:821
 msgid ""
 "Another plugin is calling the get_plugins() function too early which may "
 "block updates. We can try to fix this by calling our filter first with a "
 "must use plugin."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:695
+#: includes/class-ayecode-connect-settings.php:822
 msgid "Install now"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:707
+#: includes/class-ayecode-connect-settings.php:835
 msgid "You must connect your site before you can import demo content."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:723
+#: includes/class-ayecode-connect-settings.php:851
 msgid ""
 "It looks like you might have a coming soon or maintenance plugin active? "
 "This may block our connection server."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:729
+#: includes/class-ayecode-connect-settings.php:857
 msgid ""
 "By clicking the <b>Connect Site</b> button, you agree to our <a "
 "href='https://ayecode.io/terms-and-conditions/' target='_blank' class='text-"
 "muted' ><u>Terms of Service</u></a> and to share details with AyeCode Ltd"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:732
+#: includes/class-ayecode-connect-settings.php:860
 #: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:39
 msgid "Connect Site"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:739
+#: includes/class-ayecode-connect-settings.php:867
 msgid "Your website URL has changed, please re-connect with your new URL."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:748
+#: includes/class-ayecode-connect-settings.php:876
 msgid ""
-"It looks like you might be running on localhost, AyeCode Connect will only "
-"work on a live website."
+"This looks like a local or private site. Connecting works, but remote "
+"actions arrive when you open the admin or every few minutes, not instantly, "
+"and WP Easy Updates has to be installed by hand."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:757
+#: includes/class-ayecode-connect-settings.php:885
 msgid "AyeCode Ltd are the creators of:"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:780
+#: includes/class-ayecode-connect-settings.php:908
 msgid "Debug Info"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:787
+#: includes/class-ayecode-connect-settings.php:915
 msgid "Connection Info"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:811
+#: includes/class-ayecode-connect-settings.php:939
 msgid "Activation Secret"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:828
+#: includes/class-ayecode-connect-settings.php:956
 msgid "Debug Tools"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:835
+#: includes/class-ayecode-connect-settings.php:963
 msgid "Clear all licenses"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:836
+#: includes/class-ayecode-connect-settings.php:964
 msgid "Test Connection ability"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:848
+#: includes/class-ayecode-connect-settings.php:976
 msgid "All User Licenses Found"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:857
-#: includes/class-ayecode-connect-settings.php:879
+#: includes/class-ayecode-connect-settings.php:985
+#: includes/class-ayecode-connect-settings.php:1007
 msgid "No licenses found"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:870
+#: includes/class-ayecode-connect-settings.php:998
 msgid "All Installed Licenses"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:892
+#: includes/class-ayecode-connect-settings.php:1020
 msgid ""
 "get_plugins() return <small>(if Update ID is missing from out,  install "
 "helper plugin below)</small>"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:297
+#: includes/class-ayecode-connect-support.php:296
 msgid "How can we help?"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:320
+#: includes/class-ayecode-connect-support.php:319
 #: includes/class-ayecode-connect-turnstile-settings.php:167
 #: vendor/ayecode/wp-deactivation-survey/wp-deactivation-survey.php:69
 msgid "Documentation"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:322
+#: includes/class-ayecode-connect-support.php:321
 msgid "Browse the docs to find solutions"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:334
+#: includes/class-ayecode-connect-support.php:333
 msgid "Open Support Ticket"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:336
+#: includes/class-ayecode-connect-support.php:335
 msgid "Need more help? We got you!"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:348
+#: includes/class-ayecode-connect-support.php:347
 msgid "View Support Tickets"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:350
+#: includes/class-ayecode-connect-support.php:349
 msgid "View your previous support tickets"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:480
+#: includes/class-ayecode-connect-support.php:479
 msgid "Enable Support User Access?"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:480
+#: includes/class-ayecode-connect-support.php:479
 msgid ""
 "AyeCode Connect: If you think your issue might require support access, "
 "please enable the support user from AyeCode Connect. This can speed up the "
 "resolution time."
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:480
+#: includes/class-ayecode-connect-support.php:479
 msgid "Go to Settings"
 msgstr ""
 
@@ -765,7 +904,7 @@ msgid "Auto"
 msgstr ""
 
 #: includes/class-ayecode-connect-turnstile-settings.php:305
-#: includes/class-ayecode-demo-content.php:278 templates/import/site.php:51
+#: includes/class-ayecode-demo-content.php:278 templates/import/site.php:57
 msgid "Theme"
 msgstr ""
 
@@ -969,88 +1108,93 @@ msgstr ""
 msgid "Comment Submission Failed"
 msgstr ""
 
-#: includes/class-ayecode-connect-turnstile.php:1363
+#: includes/class-ayecode-connect-turnstile.php:1361
 msgid "You are not allowed to perform this action."
 msgstr ""
 
-#: includes/class-ayecode-connect-turnstile.php:1375
+#: includes/class-ayecode-connect-turnstile.php:1373
 msgid "Security verification failed, please try again."
 msgstr ""
 
-#: includes/class-ayecode-connect-turnstile.php:1400
+#: includes/class-ayecode-connect-turnstile.php:1398
 msgid "Turnstile API keys are verified successfully."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:250
+#: includes/class-ayecode-connect.php:273
 msgid ""
 "<b>AyeCode Connected!</b> You can now install any addons you have a license "
 "for and your license keys will automatically be synced."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:463
+#: includes/class-ayecode-connect.php:544
 msgid "Invalid Registration Data"
 msgstr ""
 
-#: includes/class-ayecode-connect.php:467
+#: includes/class-ayecode-connect.php:548
 msgid "Invalid Secret"
 msgstr ""
 
-#: includes/class-ayecode-connect.php:806
+#: includes/class-ayecode-connect.php:1069
 #, php-format
 msgid "Domain `%1$s` just failed is_usable_domain check as it is empty."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:837
+#: includes/class-ayecode-connect.php:1100
 #, php-format
 msgid ""
 "Domain `%1$s` just failed is_usable_domain check as it is in the forbidden "
 "array."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:852
+#: includes/class-ayecode-connect.php:1115
 #, php-format
 msgid ""
 "Domain `%1$s` just failed is_usable_domain check as it uses an invalid top "
 "level domain."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1191
-#: includes/class-ayecode-connect.php:1206
-#: includes/class-ayecode-connect.php:1424
+#: includes/class-ayecode-connect.php:1454
+#: includes/class-ayecode-connect.php:1469
+#: includes/class-ayecode-connect.php:1740
 msgid "Missing Authorization Header."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1212
-#: includes/class-ayecode-connect.php:1430
-#: includes/class-ayecode-connect.php:1436
+#: includes/class-ayecode-connect.php:1475
+#: includes/class-ayecode-connect.php:1748
+#: includes/class-ayecode-connect.php:1752
 msgid "Invalid Authorization Header."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1219
+#: includes/class-ayecode-connect.php:1482
 msgid "Missing blog token."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1224
-#: includes/class-ayecode-connect.php:1444
+#: includes/class-ayecode-connect.php:1487
+#: includes/class-ayecode-connect.php:1756
 msgid "You are not authorized to do that."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1359
+#: includes/class-ayecode-connect.php:1621
 msgid "Missing token"
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1494
+#: includes/class-ayecode-connect.php:1744
+msgid "Unsigned commands are only accepted from the AyeCode server."
+msgstr ""
+
+#: includes/class-ayecode-connect.php:1810
+#: includes/class-ayecode-connect.php:1822
 msgid "Specify an action"
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1756
+#: includes/class-ayecode-connect.php:2088
 #, php-format
 msgid ""
 "<b>AyeCode Connect:</b> Your website URL has changed, please %sre-connect%s "
 "this site."
 msgstr ""
 
-#: includes/class-ayecode-connect.php:1815
+#: includes/class-ayecode-connect.php:2145
 msgid "Missing site id."
 msgstr ""
 
@@ -1068,7 +1212,7 @@ msgstr ""
 msgid "Downloading Data"
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:284 templates/import/site.php:66
+#: includes/class-ayecode-demo-content.php:284 templates/import/site.php:72
 msgid "Plugins"
 msgstr ""
 
@@ -1124,146 +1268,151 @@ msgstr ""
 msgid "Fail to request download package."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:723
+#: includes/class-ayecode-demo-content.php:730
+#, php-format
+msgid "Fail to generate download package: %s"
+msgstr ""
+
+#: includes/class-ayecode-demo-content.php:730
 msgid "Fail to generate download package."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:769
+#: includes/class-ayecode-demo-content.php:778
 msgid "Could not unpack demo data file."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:864
 #: includes/class-ayecode-demo-content.php:873
+#: includes/class-ayecode-demo-content.php:882
 #, php-format
 msgid "Could not install plugins: %s."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:869
+#: includes/class-ayecode-demo-content.php:878
 #, php-format
 msgid "Plugins installed: %s."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:877
+#: includes/class-ayecode-demo-content.php:886
 #, php-format
 msgid "Errors: %s."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:886
+#: includes/class-ayecode-demo-content.php:895
 msgid "Could not install plugins:"
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:907
+#: includes/class-ayecode-demo-content.php:916
 msgid "Categories:"
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:940
+#: includes/class-ayecode-demo-content.php:949
 msgid "Page Templates:"
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:988
+#: includes/class-ayecode-demo-content.php:997
 msgid "Widgets:"
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1060
+#: includes/class-ayecode-demo-content.php:1069
 msgid "The theme installation failed."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1118
+#: includes/class-ayecode-demo-content.php:1127
 msgid "Could not access to the filesystem."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1128
+#: includes/class-ayecode-demo-content.php:1137
 msgid "Could not access to the data file."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1135
+#: includes/class-ayecode-demo-content.php:1144
 msgid "No demo data found."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1142
+#: includes/class-ayecode-demo-content.php:1151
 msgid "Invalid demo data."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1149
+#: includes/class-ayecode-demo-content.php:1158
 #, php-format
 msgid "No demo data found for %s."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1171
-#: includes/class-ayecode-demo-content.php:1175
+#: includes/class-ayecode-demo-content.php:1180
+#: includes/class-ayecode-demo-content.php:1184
 #, php-format
 msgid "Theme Install Error: %s"
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1175
+#: includes/class-ayecode-demo-content.php:1184
 msgid "Invalid demo data found for theme."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1225
+#: includes/class-ayecode-demo-content.php:1234
 #, php-format
 msgid "Could not install theme %s."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1246
+#: includes/class-ayecode-demo-content.php:1255
 #, php-format
 msgid "Could not set theme %s."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1266
+#: includes/class-ayecode-demo-content.php:1275
 msgid "Could not set plugins due to invalid data."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1367
+#: includes/class-ayecode-demo-content.php:1376
 msgid "Could not set settings due to invalid data."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1403
+#: includes/class-ayecode-demo-content.php:1412
 msgid "Could not import categories due to invalid data."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1442
+#: includes/class-ayecode-demo-content.php:1451
 msgid "Could not import templates due to invalid data."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1747
+#: includes/class-ayecode-demo-content.php:1756
 msgid "Unable to protect demo data download folder from browsing."
 msgstr ""
 
-#: includes/class-ayecode-demo-content.php:1756
+#: includes/class-ayecode-demo-content.php:1765
 msgid "Unable to create demo data download folder."
 msgstr ""
 
-#: templates/import/site.php:38 templates/import/site.php:82
+#: templates/import/site.php:44 templates/import/site.php:89
 msgid "Paid"
 msgstr ""
 
-#: templates/import/site.php:43
+#: templates/import/site.php:49
 #, php-format
 msgid ""
 "This is a 3rd party paid theme, please install and activate this theme "
 "FIRST. %sGet Product%s"
 msgstr ""
 
-#: templates/import/site.php:48 templates/import/site.php:84
+#: templates/import/site.php:54 templates/import/site.php:91
 msgid "Free"
 msgstr ""
 
-#: templates/import/site.php:95
+#: templates/import/site.php:103
 #, php-format
 msgid ""
 "This is a 3rd party paid product, please install and activate this plugin "
 "FIRST. %sGet Product%s"
 msgstr ""
 
-#: templates/import/site.php:97
+#: templates/import/site.php:106
 msgid "Paid 3rd Party"
 msgstr ""
 
-#: templates/import/site.php:128
+#: templates/import/site.php:137
 msgid "Requires Elementor Pro"
 msgstr ""
 
-#: templates/import/site.php:135
+#: templates/import/site.php:144
 msgid "View"
 msgstr ""
 
@@ -1294,533 +1443,533 @@ msgstr ""
 msgid "Something went wrong, please refresh and try again."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:369
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:370
 msgid "<b>Style Issue:</b> AyeCode UI is disable or set wrong."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:873
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:996
 msgid ""
 "<b>Style Issue:</b> AyeCode UI has changed its default version from v4 to "
 "v5, if you notice unwanted style changes, please revert to v4 (saving the "
 "settings page will remove this notice)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:937
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1065
 #: vendor/ayecode/wp-font-awesome-settings/wp-font-awesome-settings.php:421
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:944
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1072
 msgid "Here you can adjust settings if you are having compatibility issues."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:951
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1079
 msgid "BootStrap Version"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:952
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1080
 msgid ""
 "V5 is recommended, however if you have another plugin installed using v4, "
 "you may need to use v4 also."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:957
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1085
 msgid "Some options are disabled as your current theme is overriding them."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:964
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1092
 #: vendor/ayecode/wp-font-awesome-settings/wp-font-awesome-settings.php:499
 msgid "Version"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:967
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1095
 msgid "v5 (recommended)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:968
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1096
 msgid "v4 (legacy)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:974
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1102
 #: vendor/ayecode/wp-font-awesome-settings/wp-font-awesome-settings.php:541
 msgid "Frontend"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:977
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1012
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1105
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1140
 msgid "Load CSS"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:980
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1015
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1108
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1143
 msgid "Compatibility Mode (default)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:981
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1109
 msgid "Full Mode"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:982
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1017
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1110
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1145
 msgid "Disabled"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:988
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1023
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1116
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1151
 msgid "Load JS"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:991
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1026
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1119
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1154
 msgid "Core + Popper (default)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:992
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1027
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1120
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1155
 msgid "Popper"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:993
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1028
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1121
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1156
 msgid "Required functions only"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:994
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1029
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1122
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1157
 msgid "Disabled (not recommended)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1000
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1128
 msgid "HTML Font Size (px)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1003
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1131
 msgid ""
 "Our font sizing is rem (responsive based) here you can set the html font "
 "size in-case your theme is setting it too low."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1009
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1137
 #: vendor/ayecode/wp-font-awesome-settings/wp-font-awesome-settings.php:542
 msgid "Backend"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1016
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1144
 msgid "Full Mode (will cause style issues)"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1035
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1163
 msgid "Disable load on URL"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1037
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1165
 msgid ""
 "If you have backend conflict you can enter a partial URL argument that will "
 "disable the loading of AUI on those pages. Add each argument on a new line."
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1073
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1201
 msgid "AyeCode UI"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1088
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1216
 msgid "Primary Color"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1101
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:1229
 msgid "Secondary Color"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2398
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2526
 msgid "January"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2399
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2527
 msgid "February"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2400
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2528
 msgid "March"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2401
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2529
 msgid "April"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2402
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2530
 msgid "May"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2403
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2531
 msgid "June"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2404
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2532
 msgid "July"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2405
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2533
 msgid "August"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2406
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2534
 msgid "September"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2407
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2535
 msgid "October"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2408
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2536
 msgid "November"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2409
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2537
 msgid "December"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2410
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2538
 msgctxt "January abbreviation"
 msgid "Jan"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2411
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2539
 msgctxt "February abbreviation"
 msgid "Feb"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2412
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2540
 msgctxt "March abbreviation"
 msgid "Mar"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2413
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2541
 msgctxt "April abbreviation"
 msgid "Apr"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2414
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2542
 msgctxt "May abbreviation"
 msgid "May"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2415
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2543
 msgctxt "June abbreviation"
 msgid "Jun"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2416
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2544
 msgctxt "July abbreviation"
 msgid "Jul"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2417
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2545
 msgctxt "August abbreviation"
 msgid "Aug"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2418
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2546
 msgctxt "September abbreviation"
 msgid "Sep"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2419
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2547
 msgctxt "October abbreviation"
 msgid "Oct"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2420
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2548
 msgctxt "November abbreviation"
 msgid "Nov"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2421
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2549
 msgctxt "December abbreviation"
 msgid "Dec"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2422
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2550
 msgctxt "Sunday initial"
 msgid "S"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2423
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2551
 msgctxt "Monday initial"
 msgid "M"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2424
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2552
 msgctxt "Tuesday initial"
 msgid "T"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2425
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2553
 msgctxt "Wednesday initial"
 msgid "W"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2426
-msgctxt "Friday initial"
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2554
+msgctxt "Thursday initial"
 msgid "T"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2427
-msgctxt "Thursday initial"
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2555
+msgctxt "Friday initial"
 msgid "F"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2428
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2556
 msgctxt "Saturday initial"
 msgid "S"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2429
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2557
 msgid "Su"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2430
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2558
 msgid "Mo"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2431
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2559
 msgid "Tu"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2432
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2560
 msgid "We"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2433
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2561
 msgid "Th"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2434
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2562
 msgid "Fr"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2435
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2563
 msgid "Sa"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2436
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2564
 msgid "Sun"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2437
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2565
 msgid "Mon"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2438
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2566
 msgid "Tue"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2439
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2567
 msgid "Wed"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2440
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2568
 msgid "Thu"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2441
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2569
 msgid "Fri"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2442
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2570
 msgid "Sat"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2443
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2571
 msgid "Sunday"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2444
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2572
 msgid "Monday"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2445
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2573
 msgid "Tuesday"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2446
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2574
 msgid "Wednesday"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2447
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2575
 msgid "Thursday"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2448
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2576
 msgid "Friday"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2449
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2577
 msgid "Saturday"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2450
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2578
 msgid "am"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2451
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2579
 msgid "pm"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2452
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2580
 msgid "AM"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2453
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2581
 msgid "PM"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2456
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2584
 msgid "Year"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2457
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2585
 msgid "Hour"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2458
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2586
 msgid "Minute"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2459
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2587
 msgid "Wk"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2460
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2588
 msgid " to "
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2461
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2589
 msgid "Scroll to increment"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2462
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2590
 msgid "Click to toggle"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2560
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2688
 msgid "Select an option&hellip;"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2561
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2689
 msgctxt "enhanced select"
 msgid "No matches found"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2562
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2690
 msgctxt "enhanced select"
 msgid "Loading failed"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2563
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2691
 msgctxt "enhanced select"
 msgid "Please enter 1 or more characters"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2564
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2692
 msgctxt "enhanced select"
 msgid "Please enter %item% or more characters"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2565
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2693
 msgctxt "enhanced select"
 msgid "Please delete 1 character"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2566
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2694
 msgctxt "enhanced select"
 msgid "Please delete %item% characters"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2567
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2695
 msgctxt "enhanced select"
 msgid "You can only select 1 item"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2568
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2696
 msgctxt "enhanced select"
 msgid "You can only select %item% items"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2569
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2697
 msgctxt "enhanced select"
 msgid "Loading more results&hellip;"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2570
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2698
 msgctxt "enhanced select"
 msgid "Searching&hellip;"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2609
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2737
 msgctxt "time ago"
 msgid "ago"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2610
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2738
 msgctxt "time ago"
 msgid "after"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2612
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2740
 msgctxt "time ago"
 msgid "less than a minute"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2613
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2741
 msgctxt "time ago"
 msgid "about a minute"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2614
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2742
 #, php-format
 msgctxt "time ago"
 msgid "%d minutes"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2615
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2743
 msgctxt "time ago"
 msgid "about an hour"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2616
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2744
 #, php-format
 msgctxt "time ago"
 msgid "about %d hours"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2617
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2745
 msgctxt "time ago"
 msgid "a day"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2618
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2746
 #, php-format
 msgctxt "time ago"
 msgid "%d days"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2619
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2747
 msgctxt "time ago"
 msgid "about a month"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2620
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2748
 #, php-format
 msgctxt "time ago"
 msgid "%d months"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2621
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2749
 msgctxt "time ago"
 msgid "about a year"
 msgstr ""
 
-#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2622
+#: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:2750
 #, php-format
 msgctxt "time ago"
 msgid "%d years"
@@ -1855,7 +2004,7 @@ msgid "Please give us any feedback that could help us improve"
 msgstr ""
 
 #: vendor/ayecode/wp-deactivation-survey/wp-deactivation-survey.php:64
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3871
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3909
 msgid "Cancel"
 msgstr ""
 
@@ -2949,12 +3098,12 @@ msgid "Letter case"
 msgstr ""
 
 #: vendor/ayecode/wp-super-duper/sd-functions.php:1557
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:260
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:298
 msgid "No"
 msgstr ""
 
 #: vendor/ayecode/wp-super-duper/sd-functions.php:1558
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:260
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:298
 msgid "Yes"
 msgstr ""
 
@@ -3155,8 +3304,8 @@ msgid "is not contains"
 msgstr ""
 
 #: vendor/ayecode/wp-super-duper/sd-functions.php:3201
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5277
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5369
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5315
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5407
 msgid "Show Block"
 msgstr ""
 
@@ -3181,138 +3330,138 @@ msgid "Select Page..."
 msgstr ""
 
 #: vendor/ayecode/wp-super-duper/sd-functions.php:3304
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5313
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5405
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5351
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5443
 msgid "Select Template Part..."
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:314
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:352
 msgid "Select shortcode"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:330
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:368
 msgid "Insert Shortcode"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:332
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:370
 msgid "Copy Shortcode"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:546
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:1211
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:584
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:1249
 msgid "Advanced Settings"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:1504
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:1542
 #, php-format
 msgid "Placeholder for: %s"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:1730
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:1768
 msgid "General"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3033
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3071
 msgid "Placeholder for:"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3871
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3909
 msgid "Are you sure?"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3871
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:3909
 msgid "Delete"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:4022
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:4060
 msgid "Reset"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:4022
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:4060
 msgid "Close"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:4022
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:4060
 msgid "Save Rules"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5147
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5185
 msgid "Remove Rule"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5152
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5190
 msgid "Rule"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5153
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5191
 msgid "Select Rule..."
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5160
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5198
 msgid "Rule:"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5180
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5181
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5218
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5219
 msgid "FIELD"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5202
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5203
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5240
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5241
 msgid "CONDITION"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5225
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5227
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5263
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5265
 msgid "VALUE TO MATCH"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5241
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5279
 msgid "Select User Roles:"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5265
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5303
 msgid "AND"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5270
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5308
 msgid "Add Rule"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5276
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5314
 msgid "What should happen if rules met."
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5296
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5388
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5334
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5426
 msgid "Page Content"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5297
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5389
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5335
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5427
 msgid "Select Page ID..."
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5312
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5404
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5350
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5442
 msgid "Template Part"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5331
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5423
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5369
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5461
 msgid "Custom Message Type"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5332
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5424
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5370
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5462
 msgid "Default (none)"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5355
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5447
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5393
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5485
 msgid "CUSTOM MESSAGE TO SHOW"
 msgstr ""
 
-#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5368
+#: vendor/ayecode/wp-super-duper/wp-super-duper.php:5406
 msgid "What should happen if rules NOT met."
 msgstr ""
