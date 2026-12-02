@@ -96,9 +96,10 @@ If your host runs "mod security" on your hosting and has some specific additiona
 
 == Changelog ==
 
-= 2.0.2 - 2026-11-13 =
+= 2.0.2 - 2026-12-02 =
 * Demo import failed with "Fail to generate download package" on sites connected with Connect 2.0, as the download request was signed with a token those sites do not have - FIXED
 * When a demo download cannot be prepared, the import shows the reason the AyeCode API gave - CHANGED
+* Update AUI 0.2.60 and SD 1.2.39 - CHANGED
 
 = 2.0.1 - 2026-10-23 =
 * Plugins and themes are only installed when AyeCode sends the command to the site, never from commands the site fetches itself - CHANGED
