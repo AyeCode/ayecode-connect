@@ -98,6 +98,7 @@ If your host runs "mod security" on your hosting and has some specific additiona
 
 = 2.0.3 - TBD =
 * Other AyeCode plugins can make signed requests to the AyeCode API through Connect with ayecode_connect_api_request(), without handling the site token - ADDED
+* Other AyeCode plugins can add a section to the Connect settings screen with the ayecode_connect_settings_sections action - ADDED
 * The daily check-in accepts data from other AyeCode plugins through the ayecode_connect_checkin_data filter, and fires ayecode_connect_checked_in after it is sent - ADDED
 * Update AUI 0.2.61 - UPDATED
 
