@@ -1374,8 +1374,7 @@ class AyeCode_Connect_Turnstile {
 				)
 			);
 
-			update_option( 'ayecode_turnstile_verified', 'no' );
-
+			// Nothing is changed here: a forged request must not be able to mark the keys as unverified.
 			wp_send_json_error( $error );
 		}
 
