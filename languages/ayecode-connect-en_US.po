@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AyeCode Connect 2.0.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 18:54+0530\n"
-"PO-Revision-Date: 2026-12-09 18:54+0530\n"
+"POT-Creation-Date: 2026-12-09 19:24+0530\n"
+"PO-Revision-Date: 2026-12-09 19:24+0530\n"
 "Last-Translator: \n"
 "Language-Team: AyeCode Ltd <contact@ayecode.io>\n"
 "Language: en_US\n"
@@ -682,128 +682,128 @@ msgstr ""
 msgid "Install now"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:835
+#: includes/class-ayecode-connect-settings.php:844
 msgid "You must connect your site before you can import demo content."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:851
+#: includes/class-ayecode-connect-settings.php:860
 msgid ""
 "It looks like you might have a coming soon or maintenance plugin active? "
 "This may block our connection server."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:857
+#: includes/class-ayecode-connect-settings.php:866
 msgid ""
 "By clicking the <b>Connect Site</b> button, you agree to our <a "
 "href='https://ayecode.io/terms-and-conditions/' target='_blank' class='text-"
 "muted' ><u>Terms of Service</u></a> and to share details with AyeCode Ltd"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:860
+#: includes/class-ayecode-connect-settings.php:869
 #: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:98
 msgid "Connect Site"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:867
+#: includes/class-ayecode-connect-settings.php:876
 msgid "Your website URL has changed, please re-connect with your new URL."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:876
+#: includes/class-ayecode-connect-settings.php:885
 msgid ""
 "This looks like a local or private site. Connecting works, but remote "
 "actions arrive when you open the admin or every few minutes, not instantly, "
 "and WP Easy Updates has to be installed by hand."
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:885
+#: includes/class-ayecode-connect-settings.php:894
 msgid "AyeCode Ltd are the creators of:"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:908
+#: includes/class-ayecode-connect-settings.php:917
 msgid "Debug Info"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:915
+#: includes/class-ayecode-connect-settings.php:924
 msgid "Connection Info"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:939
+#: includes/class-ayecode-connect-settings.php:948
 msgid "Activation Secret"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:956
+#: includes/class-ayecode-connect-settings.php:965
 msgid "Debug Tools"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:963
+#: includes/class-ayecode-connect-settings.php:972
 msgid "Clear all licenses"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:964
+#: includes/class-ayecode-connect-settings.php:973
 msgid "Test Connection ability"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:976
+#: includes/class-ayecode-connect-settings.php:985
 msgid "All User Licenses Found"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:985
-#: includes/class-ayecode-connect-settings.php:1007
+#: includes/class-ayecode-connect-settings.php:994
+#: includes/class-ayecode-connect-settings.php:1016
 msgid "No licenses found"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:998
+#: includes/class-ayecode-connect-settings.php:1007
 msgid "All Installed Licenses"
 msgstr ""
 
-#: includes/class-ayecode-connect-settings.php:1020
+#: includes/class-ayecode-connect-settings.php:1029
 msgid ""
 "get_plugins() return <small>(if Update ID is missing from out,  install "
 "helper plugin below)</small>"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:296
+#: includes/class-ayecode-connect-support.php:298
 msgid "How can we help?"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:319
+#: includes/class-ayecode-connect-support.php:321
 #: includes/class-ayecode-connect-turnstile-settings.php:167
 #: vendor/ayecode/wp-deactivation-survey/wp-deactivation-survey.php:69
 msgid "Documentation"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:321
+#: includes/class-ayecode-connect-support.php:323
 msgid "Browse the docs to find solutions"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:333
+#: includes/class-ayecode-connect-support.php:335
 msgid "Open Support Ticket"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:335
+#: includes/class-ayecode-connect-support.php:337
 msgid "Need more help? We got you!"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:347
+#: includes/class-ayecode-connect-support.php:349
 msgid "View Support Tickets"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:349
+#: includes/class-ayecode-connect-support.php:351
 msgid "View your previous support tickets"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:479
+#: includes/class-ayecode-connect-support.php:481
 msgid "Enable Support User Access?"
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:479
+#: includes/class-ayecode-connect-support.php:481
 msgid ""
 "AyeCode Connect: If you think your issue might require support access, "
 "please enable the support user from AyeCode Connect. This can speed up the "
 "resolution time."
 msgstr ""
 
-#: includes/class-ayecode-connect-support.php:479
+#: includes/class-ayecode-connect-support.php:481
 msgid "Go to Settings"
 msgstr ""
 
@@ -1120,7 +1120,7 @@ msgstr ""
 msgid "Security verification failed, please try again."
 msgstr ""
 
-#: includes/class-ayecode-connect-turnstile.php:1398
+#: includes/class-ayecode-connect-turnstile.php:1397
 msgid "Turnstile API keys are verified successfully."
 msgstr ""
 
