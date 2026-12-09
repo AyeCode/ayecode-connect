@@ -7,7 +7,7 @@ Tags:  ayecode, service, geodirectory, userswp, getpaid
 Requires at least: 6.0
 Requires PHP: 7.2
 Tested up to: 7.2
-Stable tag: 2.0.2
+Stable tag: 2.0.3
 
 
 Use this service plugin to easily activate any of our products, open a support ticket and view documentation all from your wp-admin!
@@ -96,7 +96,7 @@ If your host runs "mod security" on your hosting and has some specific additiona
 
 == Changelog ==
 
-= 2.0.3 - TBD =
+= 2.0.3 - 2026-12-09 =
 * Other AyeCode plugins can make signed requests to the AyeCode API through Connect with ayecode_connect_api_request(), without handling the site token - ADDED
 * The daily check-in accepts data from other AyeCode plugins through the ayecode_connect_checkin_data filter, and fires ayecode_connect_checked_in after it is sent - ADDED
 * Update AUI 0.2.61 - UPDATED

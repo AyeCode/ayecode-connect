@@ -1,9 +1,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: AyeCode Connect 2.0.2\n"
+"Project-Id-Version: AyeCode Connect 2.0.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 18:44+0530\n"
+"POT-Creation-Date: 2026-12-09 18:54+0530\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: AyeCode Ltd <contact@ayecode.io>\n"
@@ -29,6 +29,10 @@ msgstr ""
 #: ayecode-connect.php:108 includes/class-ayecode-demo-content.php:290
 #: vendor/ayecode/wp-super-duper/wp-super-duper.php:3286
 msgid "Settings"
+msgstr ""
+
+#: ayecode-connect.php:180
+msgid "AyeCode Connect is not ready."
 msgstr ""
 
 #: blocks/class-ayecode-wp-nav.php:39
@@ -430,7 +434,7 @@ msgstr ""
 msgid "Log out"
 msgstr ""
 
-#: includes/class-ayecode-connect-api.php:99
+#: includes/class-ayecode-connect-api.php:116
 msgid "This site has no API token yet."
 msgstr ""
 
@@ -697,7 +701,7 @@ msgid ""
 msgstr ""
 
 #: includes/class-ayecode-connect-settings.php:860
-#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:39
+#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:98
 msgid "Connect Site"
 msgstr ""
 
@@ -1419,31 +1423,82 @@ msgstr ""
 msgid "View"
 msgstr ""
 
-#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:36
+#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:95
 msgid "Thanks for choosing an AyeCode Product!"
 msgstr ""
 
-#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:37
+#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:96
 msgid "Please confirm you wish to connect your site?"
 msgstr ""
 
-#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:38
+#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:97
 #, php-format
 msgid ""
 "<strong>Have a license?</strong> Forget about entering license keys or "
 "downloading zip files, connect your site for instant access. %slearn more%s"
 msgstr ""
 
-#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:40
+#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:99
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:375
 msgid "Connecting..."
 msgstr ""
 
-#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:41
+#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:100
 msgid "This service will only work with a live domain, not a localhost."
 msgstr ""
 
-#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:42
+#: vendor/ayecode/ayecode-connect-helper/ayecode-connect-helper.php:101
 msgid "Something went wrong, please refresh and try again."
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:283
+msgid "Major update:"
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:284
+msgid ""
+"version 3 changes the data on your site and cannot be undone. Take a full "
+"backup before you update."
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:287
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:355
+msgid "Open the version 3 upgrade screen"
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:310
+msgid ""
+"Version 3 is never installed automatically. Your auto-update setting "
+"applies again once this site is on version 3."
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:352
+msgid "Version 3 is available"
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:353
+msgid ""
+"Version 3 is a major update. It changes the data on your site and cannot be "
+"undone, so take a full backup first. Your plugins will not be updated to "
+"version 3 automatically."
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:365
+msgid "I have a backup of this site"
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:369
+msgid "Update all to version 3"
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:374
+msgid ""
+"Want to stay on version 2? Install AyeCode Connect to keep getting version "
+"2 security fixes for 12 months."
+msgstr ""
+
+#: vendor/ayecode/ayecode-connect-helper/class-ayecode-update-guard.php:375
+msgid "Install AyeCode Connect"
 msgstr ""
 
 #: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:370
