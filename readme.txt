@@ -6,7 +6,7 @@ License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Tags:  ayecode, service, geodirectory, userswp, getpaid
 Requires at least: 6.0
 Requires PHP: 7.2
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 2.0.2
 
 
@@ -41,7 +41,7 @@ To report a security vulnerability, please review our [vulnerability disclosure 
 
 * WordPress 6.0 or greater
 * PHP version 7.2 or greater
-* MySQL 5.7 or MariaDB 10.4 or greater
+* MySQL 8.0 or MariaDB 10.4 or greater
 
 = Automatic installation =
 
