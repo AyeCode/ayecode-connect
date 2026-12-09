@@ -150,6 +150,40 @@ function ayecode_connect_deactivation() {
 }
 
 /**
+ * Whether this site holds an api.ayecode.io site token, so ayecode_connect_api_request() can be used.
+ *
+ * @since 2.0.2
+ *
+ * @return bool
+ */
+function ayecode_connect_has_site_token() {
+	global $ayecode_connect;
+
+	return is_object( $ayecode_connect ) && ! empty( $ayecode_connect->api ) && (bool) $ayecode_connect->api->get_site_token();
+}
+
+/**
+ * Authenticated request to api.ayecode.io for other AyeCode plugins, signed with this site's token.
+ *
+ * @since 2.0.2
+ *
+ * @param string     $method  HTTP method.
+ * @param string     $path    Path from the API base, starting with /v1/, e.g. /v1/kits/entitlement.
+ * @param array|null $body    JSON body.
+ * @param int        $timeout Seconds.
+ * @return array|WP_Error Decoded body.
+ */
+function ayecode_connect_api_request( $method, $path, $body = null, $timeout = 30 ) {
+	global $ayecode_connect;
+
+	if ( ! is_object( $ayecode_connect ) || empty( $ayecode_connect->api ) ) {
+		return new WP_Error( 'not_connected', __( 'AyeCode Connect is not ready.', 'ayecode-connect' ) );
+	}
+
+	return $ayecode_connect->api->api_request( $method, $path, $body, $timeout );
+}
+
+/**
  * Sync licenses if connected.
  */
 function ayecode_connect_sync_licenses() {

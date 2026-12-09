@@ -89,11 +89,28 @@ class AyeCode_Connect_API {
 	}
 
 	/**
-	 * Authenticated JSON request to the new API with the site token.
+	 * Authenticated JSON request to the Connect routes of the new API with the site token.
 	 *
 	 * @return array|WP_Error decoded body
 	 */
 	public function request( $method, $path, $body = null, $timeout = 30 ) {
+		return $this->api_request( $method, '/v1/connect' . $path, $body, $timeout );
+	}
+
+	/**
+	 * Authenticated JSON request to any /v1/ route of the new API with the site token. Other AyeCode plugins reach it
+	 * through ayecode_connect_api_request(), so the token never leaves this plugin.
+	 *
+	 * @param string     $method  HTTP method.
+	 * @param string     $path    Path from the API base, starting with /v1/.
+	 * @param array|null $body    JSON body.
+	 * @param int        $timeout Seconds.
+	 * @return array|WP_Error decoded body
+	 */
+	public function api_request( $method, $path, $body = null, $timeout = 30 ) {
+		if ( 0 !== strpos( $path, '/v1/' ) || false !== strpos( $path, '..' ) ) {
+			return new WP_Error( 'api_bad_path', 'The API path must start with /v1/.' );
+		}
 		$token = $this->get_site_token();
 		if ( ! $token ) {
 			return new WP_Error( 'no_site_token', __( 'This site has no API token yet.', 'ayecode-connect' ) );
@@ -111,7 +128,7 @@ class AyeCode_Connect_API {
 		if ( null !== $body ) {
 			$args['body'] = wp_json_encode( $body );
 		}
-		$response = wp_remote_request( $this->api_base . '/v1/connect' . $path, $args );
+		$response = wp_remote_request( $this->api_base . $path, $args );
 		if ( is_wp_error( $response ) ) {
 			$this->mark_api_down();
 			return $response;
@@ -433,7 +450,7 @@ class AyeCode_Connect_API {
 				}
 			}
 		}
-		$this->request( 'POST', '/ping', array_merge(
+		$this->ping( array_merge(
 			array( 'versions' => $versions, 'local' => $this->is_local(), 'auth_paths' => get_option( $this->prefix . self::OPTION_AUTH_LOG, array() ) ),
 			$this->site_environment()
 		) );
@@ -480,8 +497,33 @@ class AyeCode_Connect_API {
 	/** Check in now (after connecting, or once WP Easy Updates is installed), not only on the daily cron. */
 	public function check_in() {
 		if ( $this->get_site_token() ) {
-			$this->request( 'POST', '/ping', $this->site_environment(), 10 );
+			$this->ping( $this->site_environment(), 10 );
 		}
+	}
+
+	/**
+	 * Send a check-in. Other AyeCode plugins add their own block of data with the ayecode_connect_checkin_data filter
+	 * (covered by the consent given when connecting) and hear about a successful one with ayecode_connect_checked_in,
+	 * so they can reset anything they count between check-ins.
+	 *
+	 * @param array $data    Check-in data.
+	 * @param int   $timeout Seconds.
+	 * @return array|WP_Error decoded body
+	 */
+	protected function ping( $data, $timeout = 30 ) {
+		$extra = apply_filters( 'ayecode_connect_checkin_data', array() );
+		if ( is_array( $extra ) ) {
+			// Plugins add keys of their own; they never replace what Connect sends.
+			$data = array_merge( $extra, $data );
+		}
+
+		$response = $this->request( 'POST', '/ping', $data, $timeout );
+
+		if ( ! is_wp_error( $response ) ) {
+			do_action( 'ayecode_connect_checked_in', $response, $data );
+		}
+
+		return $response;
 	}
 
 	/** Count which permission path accepted commands, so support and the daily ping can see 1.4.x vs 2.0 traffic. */
