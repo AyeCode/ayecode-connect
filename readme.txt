@@ -7,7 +7,7 @@ Tags:  ayecode, service, geodirectory, userswp, getpaid
 Requires at least: 6.0
 Requires PHP: 7.2
 Tested up to: 7.2
-Stable tag: 2.0.2
+Stable tag: 2.0.3
 
 
 Use this service plugin to easily activate any of our products, open a support ticket and view documentation all from your wp-admin!
