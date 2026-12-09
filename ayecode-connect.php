@@ -152,7 +152,7 @@ function ayecode_connect_deactivation() {
 /**
  * Whether this site holds an api.ayecode.io site token, so ayecode_connect_api_request() can be used.
  *
- * @since 2.0.2
+ * @since 2.0.3
  *
  * @return bool
  */
@@ -165,7 +165,7 @@ function ayecode_connect_has_site_token() {
 /**
  * Authenticated request to api.ayecode.io for other AyeCode plugins, signed with this site's token.
  *
- * @since 2.0.2
+ * @since 2.0.3
  *
  * @param string     $method  HTTP method.
  * @param string     $path    Path from the API base, starting with /v1/, e.g. /v1/kits/entitlement.
