@@ -825,6 +825,15 @@ if ( ! class_exists( 'AyeCode_Connect_Settings' ) ) {
 									</div></div></div>';
 									}
 								}
+
+								/**
+								 * Lets other AyeCode plugins add a section to the settings screen of a connected site.
+								 *
+								 * @since 2.0.3
+								 *
+								 * @param AyeCode_Connect $client The Connect client.
+								 */
+								do_action( 'ayecode_connect_settings_sections', $this->client );
 							} else {
 								$connect_url = esc_url( wp_nonce_url( admin_url( 'admin.php?page=ayecode-connect&ac-start=1' ), 'ayecode-connect-start' ) );
 								$this->registration_status_notice();

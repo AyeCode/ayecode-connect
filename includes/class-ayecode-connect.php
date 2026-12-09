@@ -1319,7 +1319,7 @@ if ( ! class_exists( 'AyeCode_Connect' ) ) :
 			// enable support user
 			if($enable){
 				// Generate a temp key
-				$key = wp_generate_password( 20 );
+				$key = wp_generate_password( 20, false );
 				$hash = wp_hash_password( $key  );
 
 				// Valid for seconds

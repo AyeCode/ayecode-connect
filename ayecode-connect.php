@@ -3,7 +3,7 @@
  * Plugin Name: AyeCode Connect
  * Plugin URI: https://ayecode.io/
  * Description: A service plugin letting users connect AyeCode Services to their site.
- * Version: 2.0.2
+ * Version: 2.0.3
  * Author: AyeCode
  * Author URI: https://ayecode.io
  * Requires at least: 6.0
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( !defined( 'AYECODE_CONNECT_VERSION' ) ) {
-	define( 'AYECODE_CONNECT_VERSION', '2.0.2' );
+	define( 'AYECODE_CONNECT_VERSION', '2.0.3' );
 }
 
 if ( !defined( 'AYECODE_CONNECT_SSL_VERIFY' ) ) {
@@ -152,7 +152,7 @@ function ayecode_connect_deactivation() {
 /**
  * Whether this site holds an api.ayecode.io site token, so ayecode_connect_api_request() can be used.
  *
- * @since 2.0.2
+ * @since 2.0.3
  *
  * @return bool
  */
@@ -165,7 +165,7 @@ function ayecode_connect_has_site_token() {
 /**
  * Authenticated request to api.ayecode.io for other AyeCode plugins, signed with this site's token.
  *
- * @since 2.0.2
+ * @since 2.0.3
  *
  * @param string     $method  HTTP method.
  * @param string     $path    Path from the API base, starting with /v1/, e.g. /v1/kits/entitlement.

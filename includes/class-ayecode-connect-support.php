@@ -142,7 +142,9 @@ class AyeCode_Connect_Support {
 
 		if ( ! empty( $_POST['ayecode_connect_support_user'] ) && $this->support_user && $key_hash = get_transient( $this->prefix . "_support_user_key" ) ) {
 
-			$key = sanitize_text_field( urldecode( $_POST['ayecode_connect_support_user'] ) );
+			// The key arrives from a normal form post, already decoded by PHP. Decoding it again altered any key with a
+			// "%" or "+" in it.
+			$key = sanitize_text_field( wp_unslash( $_POST['ayecode_connect_support_user'] ) );
 			if ( wp_check_password( $key, $key_hash ) && $this->support_user > time() ) {
 				$support_user = get_user_by( 'login', 'ayecode_connect_support_user' );
 				if ( ! ( ! empty( $support_user ) && isset( $support_user->ID ) && ! empty( $support_user->ID ) ) ) {
