@@ -780,7 +780,7 @@ if ( ! class_exists( 'AyeCode_Connect' ) ) :
 		 * @return array|bool|mixed|WP_Error
 		 */
 		public function sync_licences() {
-			if ( ( defined( 'WP_DEBUG' ) && WP_DEBUG ) } || ( defined( 'AYECODE_CONNECT_DEBUG' ) && AYECODE_CONNECT_DEBUG ) ) {
+			if ( ( defined( 'WP_DEBUG' ) && WP_DEBUG ) || ( defined( 'AYECODE_CONNECT_DEBUG' ) && AYECODE_CONNECT_DEBUG ) ) {
 				error_log( 'sync_licenses run' );
 			}
 
