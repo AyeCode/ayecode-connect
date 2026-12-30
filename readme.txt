@@ -97,6 +97,7 @@ If your host runs "mod security" on your hosting and has some specific additiona
 
 = 2.0.4 - TBD =
 * Update SD 1.2.40 - UPDATED
+* sync_licenses logging in error log even debug log is disabled - FIXED
 
 = 2.0.3 - 2026-12-09 =
 * Turnstile key verification request without a valid security token no longer marks the keys as unverified - SECURITY
