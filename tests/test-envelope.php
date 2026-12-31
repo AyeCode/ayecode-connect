@@ -34,7 +34,4 @@ $e = $base; $e['jti'] = 'J6'; $sig = $sign( $e ); $e['payload']['slug'] = 'evil'
 $e = $base; $e['jti'] = 'J7'; $e['kid'] = 'nope'; check( 'unknown kid rejected', is_wp_error( $r = $v->verify( $e, $sign( $e ), 4839, 'https://example.com' ) ) && $r->get_error_code() === 'envelope_unknown_kid' );
 $e = $base; $e['jti'] = 'J8'; check( 'canonical string envelope accepted', true === $v->verify( AyeCode_Connect_Envelope::canonical_json( $e ), $sign( $e ), 4839, 'https://example.com' ) );
 check( 'spki to raw', strlen( AyeCode_Connect_Envelope::spki_to_raw( 'MCowBQYDK2VwAyEAQQRiDPwvQ17LA8m3GZp2ZaDMBDw0FitywpgdkjRA7Po=' ) ) === 32 );
-$_SERVER['REMOTE_ADDR'] = '203.0.113.9'; $_SERVER['HTTP_X_FORWARDED_FOR'] = '173.208.153.114';
-check( 'remote_addr ignores X-Forwarded-For', AyeCode_Connect_Envelope::remote_addr() === '203.0.113.9' );
-check( 'legacy ip list has old server', in_array( '173.208.153.114', $v->get_allowed_legacy_ips(), true ) );
 echo "\n$pass passed, $fail failed\n"; exit( $fail ? 1 : 0 );

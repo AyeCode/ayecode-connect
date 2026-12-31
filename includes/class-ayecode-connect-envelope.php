@@ -20,13 +20,9 @@ class AyeCode_Connect_Envelope {
 		'2026-10' => 'QQRiDPwvQ17LA8m3GZp2ZaDMBDw0FitywpgdkjRA7Po=',
 	);
 
-	/** Old server IP, allowed only for legacy (unsigned) commands until 2.1. */
-	const LEGACY_IPS = array( '173.208.153.114' );
-
 	const CLOCK_SKEW = 60;
 	const OPTION_SEEN = 'ayecode_connect_seen_jti';
 	const TRANSIENT_KEYS = 'ayecode_connect_api_keys';
-	const TRANSIENT_IPS = 'ayecode_connect_api_ips';
 
 	/** @var string */
 	protected $api_base;
@@ -140,35 +136,6 @@ class AyeCode_Connect_Envelope {
 		}
 
 		return array_merge( $keys, is_array( $remote ) ? $remote : array() );
-	}
-
-	/**
-	 * IPs allowed to send legacy (JWT only, unsigned) commands. Hardcoded old server union the API's list.
-	 * Transitional; removed in 2.1.
-	 */
-	public function get_allowed_legacy_ips() {
-		$ips    = self::LEGACY_IPS;
-		$remote = get_transient( self::TRANSIENT_IPS );
-		if ( false === $remote ) {
-			$remote = array();
-			$body   = $this->fetch_json( '/v1/ips.json' );
-			if ( ! empty( $body['ips'] ) && is_array( $body['ips'] ) ) {
-				$remote = array_values( array_filter( array_map( 'sanitize_text_field', $body['ips'] ), function ( $ip ) {
-					return (bool) filter_var( $ip, FILTER_VALIDATE_IP );
-				} ) );
-			}
-			set_transient( self::TRANSIENT_IPS, $remote, DAY_IN_SECONDS );
-		}
-
-		return array_values( array_unique( array_merge( $ips, is_array( $remote ) ? $remote : array() ) ) );
-	}
-
-	/**
-	 * The request IP for the legacy path. REMOTE_ADDR only: forwarded-for headers are attacker controlled
-	 * on any host that is not behind a trusted proxy.
-	 */
-	public static function remote_addr() {
-		return isset( $_SERVER['REMOTE_ADDR'] ) ? trim( (string) $_SERVER['REMOTE_ADDR'] ) : '';
 	}
 
 	protected function fetch_json( $path ) {

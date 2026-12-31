@@ -171,16 +171,16 @@ $env = $q['commands'][0];
 $req = new WP_REST_Request( 'POST', '/ayecode-connect/v1/do_action' ); $req->set_param( 'envelope', $env['envelope'] ); $req->set_param( 'signature', $env['signature'] );
 chk( 'has_permission accepts a signed envelope via REST', $c->has_permission( $req ) === true );
 chk( 'has_permission rejects the same envelope replayed', is_wp_error( $c->has_permission( $req ) ) );
-// legacy: HS256 JWT with a blog token, from a spoofed vs a real sender IP
+// unsigned: an HS256 JWT with a valid blog token is refused whatever the sender address (2.0.5)
 update_option( $prefix . '_blog_token', 'legacy-test-token' );
 $jwt = AyeCode_Connect::encode( array( 'blog_id' => $c->get_blog_id() ), 'legacy-test-token' );
 $req2 = new WP_REST_Request( 'POST', '/ayecode-connect/v1/do_action' ); $req2->set_header( 'Authorization', 'X_AUTH ' . $jwt );
 $_SERVER['REMOTE_ADDR'] = '203.0.113.9'; $_SERVER['HTTP_X_FORWARDED_FOR'] = '173.208.153.114'; $_SERVER['HTTP_CLIENT_IP'] = '173.208.153.114';
-chk( 'legacy JWT with spoofed X-Forwarded-For is rejected', is_wp_error( $c->has_permission( $req2 ) ) );
+chk( 'unsigned JWT with spoofed X-Forwarded-For is rejected', is_wp_error( $c->has_permission( $req2 ) ) );
 $_SERVER['REMOTE_ADDR'] = '173.208.153.114';
-chk( 'legacy JWT from the old server IP is accepted', $c->has_permission( $req2 ) === true );
+chk( 'unsigned JWT from the old server IP is rejected', is_wp_error( $c->has_permission( $req2 ) ) );
 $req3 = new WP_REST_Request( 'POST', '/ayecode-connect/v1/do_action' ); $req3->set_header( 'Authorization', 'X_AUTH ' . AyeCode_Connect::encode( array( 'blog_id' => $c->get_blog_id() ), 'wrong-token' ) );
-chk( 'legacy JWT with wrong secret is rejected even from the old IP', is_wp_error( $c->has_permission( $req3 ) ) );
+chk( 'unsigned JWT with wrong secret is rejected', is_wp_error( $c->has_permission( $req3 ) ) );
 delete_option( $prefix . '_blog_token' );
 
 // ---- 7. download allow-list used by install_plugin ----

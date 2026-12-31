@@ -1735,31 +1735,11 @@ if ( ! class_exists( 'AyeCode_Connect' ) ) :
 				return new WP_Error( 'rest_forbidden', $verified->get_error_message(), array( 'status' => 401 ) );
 			}
 
-			// Legacy (removed in 2.1): HS256 JWT with the blog token, only from an allowed sender IP.
-			// REMOTE_ADDR only; forwarded-for headers are attacker controlled.
-			$jwt = $this->get_jwt( $request );
-			if ( empty( $jwt ) ) {
-				return new WP_Error( 'rest_forbidden', esc_html__( 'Missing Authorization Header.', 'ayecode-connect' ), array( 'status' => 401 ) );
-			}
-			if ( ! in_array( AyeCode_Connect_Envelope::remote_addr(), $this->api->envelope()->get_allowed_legacy_ips(), true ) ) {
-				$this->api->log_auth( 'legacy_rejected_ip' );
-				return new WP_Error( 'rest_forbidden', esc_html__( 'Unsigned commands are only accepted from the AyeCode server.', 'ayecode-connect' ), array( 'status' => 401 ) );
-			}
-			$tokens = explode( '.', $jwt );
-			if ( count( $tokens ) != 3 ) {
-				return new WP_Error( 'rest_forbidden', esc_html__( 'Invalid Authorization Header.', 'ayecode-connect' ), array( 'status' => 401 ) );
-			}
-			$body = json_decode( self::url_safe_base64_decode( $tokens[1] ) );
-			if ( empty( $body ) ) {
-				return new WP_Error( 'rest_forbidden', esc_html__( 'Invalid Authorization Header.', 'ayecode-connect' ), array( 'status' => 401 ) );
-			}
-			$key = $this->get_access_token();
-			if ( empty( $key ) || empty( self::decode( $jwt, $key ) ) ) {
-				return new WP_Error( 'rest_forbidden', esc_html__( 'You are not authorized to do that.', 'ayecode-connect' ), array( 'status' => 401 ) );
-			}
-			$this->api->log_auth( 'legacy_jwt' );
+			// Since 2.0.5 only a signed envelope is accepted. The older unsigned path (a blog token JWT from an
+			// allowed sender address) is gone: the sender address can be forged on hosts behind a proxy.
+			$this->api->log_auth( 'unsigned_rejected' );
 
-			return true;
+			return new WP_Error( 'rest_forbidden', esc_html__( 'Unsigned commands are not accepted.', 'ayecode-connect' ), array( 'status' => 401 ) );
 		}
 
 		/**
@@ -1894,11 +1874,7 @@ if ( ! class_exists( 'AyeCode_Connect' ) ) :
 		 * @return array
 		 */
 		public function test_connection( $request  ) {
-			// Validate
-			if ( ! $this->validate_request() ) {
-				return array( "success" => false );
-			}
-
+			// The one minute hash set by the admin who started the test is the check; the sender address proves nothing.
 			$hash        = is_scalar( $request['hash'] ) ? esc_attr( $request['hash'] ) : '';
 			$stored_hash = esc_attr( get_transient('ac_test_connection') );
 			$success     = false;
@@ -1920,48 +1896,6 @@ if ( ! class_exists( 'AyeCode_Connect' ) ) :
 				);
 
 			return $result;
-		}
-
-		/**
-		 * Validate the request origin.
-		 *
-		 * This file is not even loaded unless it passes JWT validation.
-		 *
-		 * @return bool
-		 */
-		private function validate_request() {
-			$result = false;
-
-			if ( $this->get_server_ip() === "173.208.153.114" ) {
-				$result = true;
-			}
-
-			return $result;
-		}
-
-		/**
-		 * Get the request has come from our server.
-		 *
-		 * @return string
-		 */
-		private function get_server_ip() {
-			if ( ! empty( $_SERVER['HTTP_CLIENT_IP'] ) ) {
-				//check ip from share internet
-				$ip = $_SERVER['HTTP_CLIENT_IP'];
-			} elseif ( ! empty( $_SERVER['HTTP_X_FORWARDED_FOR'] ) ) {
-				//to check ip is pass from proxy
-				$ip = $_SERVER['HTTP_X_FORWARDED_FOR'];
-			} else {
-				$ip = $_SERVER['REMOTE_ADDR'];
-			}
-
-			// Cloudflare can provide a comma separated ip list
-			if ( strpos( $ip, ',' ) !== false ) {
-				$array = explode( ",", $ip );
-				$ip    = reset( $array );
-			}
-
-			return $ip;
 		}
 
 		/**

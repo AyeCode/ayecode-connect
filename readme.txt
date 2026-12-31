@@ -7,7 +7,7 @@ Tags:  ayecode, service, geodirectory, userswp, getpaid
 Requires at least: 6.0
 Requires PHP: 7.2
 Tested up to: 7.2
-Stable tag: 2.0.4
+Stable tag: 2.0.5
 
 Use this service plugin to easily activate any of our products, open a support ticket and view documentation all from your wp-admin!
 
@@ -94,6 +94,9 @@ If your host runs "mod security" on your hosting and has some specific additiona
 3. Connected.
 
 == Changelog ==
+
+= 2.0.5 - 2026-12-31 =
+* Remote commands are accepted only as signed messages, the older unsigned path from old server is now removed - FIXED/SECURITY
 
 = 2.0.4 - 2026-12-30 =
 * Update SD 1.2.40 - UPDATED
